@@ -6,7 +6,7 @@ the complete trade lifecycle for FX and ETD instruments.
 State machine enforces valid transitions at every step.
 STP processing automates post-trade workflows.
 
-![img.png](img.png)
+![Swagger UI](![img.png](img.png))
 
 ## Business Context
 
@@ -116,12 +116,13 @@ compliance (MiFID II T+1 reporting).
 
 ## Screenshots
 
-![Swagger UI](screenshots/swagger-ui.png)
-![Order creation](screenshots/order-create.png)
-![Partial fill](screenshots/partial-fill.png)
-![STP processing](screenshots/stp-output.png)
-![Cancel rejected](screenshots/cancel-rejected.png)
-![Terminal logs](screenshots/terminal-logs.png)
+![Swagger UI](![img.png](img.png))
+![Order creation](![img_3.png](img_3.png))
+![Partial fill](![img_4.png](img_4.png))
+![Partial fill response](![img_5.png](img_5.png))
+![Fill response](![img_6.png](img_6.png))
+![STP processing](![img_7.png](img_7.png))
+![Cancel rejected](![img_8.png](img_8.png))
 
 ## Possible Improvements
 
