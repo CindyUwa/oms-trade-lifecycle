@@ -37,10 +37,10 @@ log = logging.getLogger("oms")
 
 # ── App ───────────────────────────────────────────────────────────────────────
 app = FastAPI(
-    title="OMS Mini — Order Management System",
+    title="OMS — Order Management System",
     version="1.0.0",
     description="""
-    Mini Order Management System simulating the complete
+    Order Management System simulating the complete
     trade lifecycle for FX and ETD instruments.
 
     Covers: order creation, acknowledgement, partial fills,
